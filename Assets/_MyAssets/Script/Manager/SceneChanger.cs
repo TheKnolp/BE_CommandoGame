@@ -11,6 +11,10 @@ public class SceneChanger : MonoBehaviour
     {
         SceneManager.LoadScene("Menu");
     }
+    public void GoToTuto()
+    {
+        SceneManager.LoadScene("Tuto");
+    }
     public void Quit()
     {
         Application.Quit();
