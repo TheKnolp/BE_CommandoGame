@@ -10,11 +10,12 @@ public class GuardAlertState : GuardBaseState
     public override void Enter()
     {
         Debug.Log("I need to check position");
+        Guard.lastKnownPosition = Guard.Target.position;
     }
 
     public override void Exit()
     {
-        SceneManager.LoadScene("Main");
+        Debug.Log("It was prbly nothing");
     }
 
     public override void Tick()

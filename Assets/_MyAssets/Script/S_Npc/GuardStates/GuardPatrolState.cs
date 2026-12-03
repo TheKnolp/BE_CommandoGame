@@ -7,6 +7,8 @@ public class GuardPatrolState : GuardBaseState
     public override void Enter()
     {
         Debug.Log("Entering Patrol");
+        Guard.AdvanceToNextWaypoint();
+        Guard.MoveTo(Guard.GetCurrentWaypoint().position);
     }
 
     public override void Exit()
@@ -21,5 +23,5 @@ public class GuardPatrolState : GuardBaseState
             Guard.AdvanceToNextWaypoint();
             Guard.MoveTo(Guard.GetCurrentWaypoint().position);
         }
-    }
+    } 
 }

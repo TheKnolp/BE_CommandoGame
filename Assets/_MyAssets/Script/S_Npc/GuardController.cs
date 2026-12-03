@@ -52,7 +52,7 @@ public class GuardController : MonoBehaviour
     private NavMeshAgent agent;
     private int currentWaypointIndex = 0;
     private float lastSeenTime = -999f;
-    private Vector3 lastKnownPosition;
+    public Vector3 lastKnownPosition;
     private StateMachine stateMachine;
     private GuardPatrolState patrolState;
     private GuardAlertState alertState;
@@ -75,6 +75,7 @@ public class GuardController : MonoBehaviour
         alertState = new GuardAlertState(this);
         shootingState = new GuardShootingState(this);
         saveWaypointTime = waypointWaitTime;
+        lastSeenTime = memoryDuration;
     }
 
     private void Start()
@@ -87,12 +88,16 @@ public class GuardController : MonoBehaviour
         stateMachine.Tick();
         if (CanSeeTarget() == true|| alarmOn==true)
         {
-            lastKnownPosition = target.position;
             stateMachine.ChangeState(alertState);
+            lastSeenTime -= Time.deltaTime;
+            print(lastSeenTime);
         }
-        else if (CanSeeTarget() == false)
-        {
+
+        if (lastSeenTime<=0f)
+        { 
             stateMachine.ChangeState(patrolState);
+            alarmOn = false;
+            lastSeenTime = memoryDuration;
         }
 
         if(CanSeeTarget() == true && (stateMachine.CurrentState==alertState))
@@ -101,10 +106,6 @@ public class GuardController : MonoBehaviour
             {
                 SceneManager.LoadScene("Death");
             }
-        }
-        else if (CanSeeTarget() == false && (stateMachine.CurrentState==alertState))
-        {
-
         }
     }
 

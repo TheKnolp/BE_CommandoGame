@@ -12,6 +12,9 @@ EditorBuildSettings:
     path: Assets/_MyAssets/Scene/Menu.unity
     guid: ae6869acb94bf2b4fb92e337cd2d3dc8
   - enabled: 1
+    path: Assets/_MyAssets/Scene/Tuto.unity
+    guid: 69e5cc8bb25059049bba42a6476d08ec
+  - enabled: 1
     path: Assets/_MyAssets/Scene/Main.unity
     guid: 25f22c2dd7914a24f823d8e4f0c7031b
   - enabled: 1
