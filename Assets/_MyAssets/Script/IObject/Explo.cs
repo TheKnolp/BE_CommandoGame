@@ -11,5 +11,6 @@ public class Explo : MonoBehaviour, IInteractable
     public void Interact(GameObject interactor)
     {
         print("Has grab Explosive");
+        Destroy(this.gameObject);
     }
 }
