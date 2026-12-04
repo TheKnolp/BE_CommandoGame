@@ -3779,6 +3779,10 @@ PrefabInstance:
       value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 5795911611270361185, guid: 94f93f48ba51ff540942f99030194909, type: 3}
+      propertyPath: textMeshProUGUI
+      value: 
+      objectReference: {fileID: 412990946}
+    - target: {fileID: 5795911611270361185, guid: 94f93f48ba51ff540942f99030194909, type: 3}
       propertyPath: patrolWaypoints.Array.size
       value: 4
       objectReference: {fileID: 0}
@@ -7604,6 +7608,10 @@ PrefabInstance:
       value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 5795911611270361185, guid: 94f93f48ba51ff540942f99030194909, type: 3}
+      propertyPath: textMeshProUGUI
+      value: 
+      objectReference: {fileID: 412990946}
+    - target: {fileID: 5795911611270361185, guid: 94f93f48ba51ff540942f99030194909, type: 3}
       propertyPath: patrolWaypoints.Array.size
       value: 4
       objectReference: {fileID: 0}
@@ -7868,6 +7876,10 @@ PrefabInstance:
       propertyPath: memoryDuration
       value: 20
       objectReference: {fileID: 0}
+    - target: {fileID: 5795911611270361185, guid: 94f93f48ba51ff540942f99030194909, type: 3}
+      propertyPath: textMeshProUGUI
+      value: 
+      objectReference: {fileID: 412990946}
     - target: {fileID: 5795911611270361185, guid: 94f93f48ba51ff540942f99030194909, type: 3}
       propertyPath: patrolWaypoints.Array.size
       value: 4
@@ -8237,6 +8249,10 @@ PrefabInstance:
       propertyPath: memoryDuration
       value: 20
       objectReference: {fileID: 0}
+    - target: {fileID: 5795911611270361185, guid: 94f93f48ba51ff540942f99030194909, type: 3}
+      propertyPath: textMeshProUGUI
+      value: 
+      objectReference: {fileID: 412990946}
     - target: {fileID: 5795911611270361185, guid: 94f93f48ba51ff540942f99030194909, type: 3}
       propertyPath: patrolWaypoints.Array.size
       value: 4
@@ -12540,6 +12556,10 @@ PrefabInstance:
       propertyPath: memoryDuration
       value: 20
       objectReference: {fileID: 0}
+    - target: {fileID: 5795911611270361185, guid: 94f93f48ba51ff540942f99030194909, type: 3}
+      propertyPath: textMeshProUGUI
+      value: 
+      objectReference: {fileID: 412990946}
     - target: {fileID: 5795911611270361185, guid: 94f93f48ba51ff540942f99030194909, type: 3}
       propertyPath: patrolWaypoints.Array.size
       value: 4
@@ -31188,6 +31208,10 @@ PrefabInstance:
       value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 5795911611270361185, guid: 94f93f48ba51ff540942f99030194909, type: 3}
+      propertyPath: textMeshProUGUI
+      value: 
+      objectReference: {fileID: 412990946}
+    - target: {fileID: 5795911611270361185, guid: 94f93f48ba51ff540942f99030194909, type: 3}
       propertyPath: patrolWaypoints.Array.size
       value: 5
       objectReference: {fileID: 0}
@@ -41007,6 +41031,10 @@ PrefabInstance:
       propertyPath: memoryDuration
       value: 20
       objectReference: {fileID: 0}
+    - target: {fileID: 5795911611270361185, guid: 94f93f48ba51ff540942f99030194909, type: 3}
+      propertyPath: textMeshProUGUI
+      value: 
+      objectReference: {fileID: 412990946}
     - target: {fileID: 5795911611270361185, guid: 94f93f48ba51ff540942f99030194909, type: 3}
       propertyPath: patrolWaypoints.Array.size
       value: 5
