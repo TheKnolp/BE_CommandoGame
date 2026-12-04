@@ -1,8 +1,10 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class Explo : MonoBehaviour, IInteractable
 {
+    [SerializeField]
+    Image check;
     public bool CanInteract(GameObject interactor)
     {
         return true;
@@ -11,6 +13,7 @@ public class Explo : MonoBehaviour, IInteractable
     public void Interact(GameObject interactor)
     {
         print("Has grab Explosive");
+        check.enabled =true;
         Destroy(this.gameObject);
     }
 }

@@ -1,10 +1,13 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class Sub : MonoBehaviour, IInteractable
 {
 
     [SerializeField]
     GuardController[] controller;
+    [SerializeField]
+    Image check;
     public bool CanInteract(GameObject interactor)
     {
         if(interactor.GetComponent<Interaction>().hasExplosive)
@@ -23,6 +26,7 @@ public class Sub : MonoBehaviour, IInteractable
         {
             controller[i].alarmOn = true;
         }
+        check.enabled = true;
         print("HasCompletObjective");
         interactor.GetComponent<Interaction>().hasCompletOBJ = true;
     }

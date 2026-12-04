@@ -1,4 +1,5 @@
 using System;
+using TMPro;
 using UnityEngine;
 using UnityEngine.AI;
 using UnityEngine.Events;
@@ -6,6 +7,8 @@ using UnityEngine.SceneManagement;
 [RequireComponent(typeof(NavMeshAgent))]
 public class GuardController : MonoBehaviour
 {
+    [SerializeField]
+    TextMeshProUGUI textMeshProUGUI;
     [Header("Perception & Vision")]
     [Tooltip("Distance maximale à laquelle le garde peut voir.")]
     [SerializeField] private float viewDistance = 12f;
@@ -60,6 +63,7 @@ public class GuardController : MonoBehaviour
 
     public bool alarmOn = false;
 
+    
 
     // Propriété de lecture publique pour l'outillage de débug (GuardDebugger)
     public string CurrentStateName => stateMachine != null && stateMachine.CurrentState != null 
@@ -89,6 +93,7 @@ public class GuardController : MonoBehaviour
         if (CanSeeTarget() == true|| alarmOn==true)
         {
             stateMachine.ChangeState(alertState);
+            textMeshProUGUI.enabled = true;
             lastSeenTime -= Time.deltaTime;
             print(lastSeenTime);
         }
@@ -98,6 +103,7 @@ public class GuardController : MonoBehaviour
             stateMachine.ChangeState(patrolState);
             alarmOn = false;
             lastSeenTime = memoryDuration;
+            textMeshProUGUI.enabled = false;
         }
 
         if(CanSeeTarget() == true && (stateMachine.CurrentState==alertState))
