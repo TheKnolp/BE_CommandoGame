@@ -1,4 +1,8 @@
-# BE\_CommandoGame
+# BE\_CommandoGame : erwan.berthaud@ensam.eu
+
+
+
+git : https://github.com/TheKnolp/BE\_CommandoGame
 
 A little project about making an infiltration game
 
@@ -15,7 +19,8 @@ How to Play :
 Objectives :
 
 &#x09;- Grab explosive
-- Plant them on the submarine
+
+* Plant them on the submarine
 
 &#x09;- get out by using the heli
 
@@ -52,7 +57,7 @@ Project Requirements :
 &#x09;	- performance
 
 &#x09;	- FeedBack
-	WIP :
+WIP :
 
 &#x09;	- Camera controller with right click
 
@@ -62,7 +67,7 @@ Project Requirements :
 
 
 
-Know Issue : 
+Know Issue :
 
 &#x09;- Alerted state working 50% of time.
 
